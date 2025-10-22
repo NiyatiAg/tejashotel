@@ -20,7 +20,7 @@ function App() {
       {!isOwnerPath && <Navbar />}
      {false && <HotelReg/> }
       <div className='min-h-[70vh]'>
-        <Routes>
+        <Routes >
           <Route path='/' element={<Home/>} />
           <Route path='/rooms' element={<AllRooms/>} />
           <Route path='/rooms/:id' element={<RoomDetails/>} />
